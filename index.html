@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+    <!-- START SCREEN -->
+    <div id="startScreen" class="card active">
+        <h1>Guess the Number</h1>
+        <p>I'm thinking of a number between 1 and 100.<br>
+        Can you guess it? I'll give you hints along the way!</p>
+        <button class="btn" onclick="startGame()">Start Game</button>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="card">
+        <h2>Make Your Guess</h2>
+        <p class="attempts">Attempts: <span id="attemptCount">0</span></p>
+
+        <div class="input-area">
+            <input type="number" id="guessInput" placeholder="Enter your guess" />
+            <button class="btn" onclick="checkGuess()">Submit</button>
+        </div>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="resultScreen" class="card">
+        <h2>Congratulations!</h2>
+        <p>You guessed it right in <span id="finalAttempts"></span> attempts!</p>
+
+        <div class="score-box">
+            <p>Your Score</p>
+            <h3 id="score"></h3>
+        </div>
+
+        <button class="btn" onclick="restartGame()">Play Again</button>
+        <p class="small">Great job! You found it!</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
